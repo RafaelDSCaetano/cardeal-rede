@@ -56,8 +56,7 @@ cardeal-rede/
 │   ├── http.pcapng                         # Handshake TCP + GET http://www.cardeal.local/ (TCP 80)
 │   └── email.pcapng                        # Sessão SMTP completa (TCP 25)
 └── relatorio/
-    ├── relatorio_final.md                  # Relatório técnico completo
-    └── guia_passo_a_passo_conjunto2.md     # Memorial passo a passo com resolução de erros
+    └── relatorio_final.pdf                 # Relatório técnico final em PDF
 ```
 
 ---
