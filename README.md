@@ -1,7 +1,6 @@
 # Infraestrutura de Rede Corporativa — Cardeal Ltda.
 
 **Universidade Federal de Pelotas (UFPel)**  
-**Centro de Desenvolvimento Tecnológico (CDTec)**  
 **Disciplina:** Redes de Computadores  
 
 Repositório contendo os scripts de configuração, arquivos de referência dos serviços, diagrama de topologia, capturas de pacotes do Wireshark (`.pcapng`) e o relatório técnico da infraestrutura de rede da empresa hipotética **Cardeal Ltda.**
